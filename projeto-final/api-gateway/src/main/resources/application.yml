@@ -1,0 +1,19 @@
+server:
+  port: 8080
+  error:
+    include-message: never
+    include-stacktrace: never
+
+spring:
+  application:
+    name: api-gateway
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration
+
+# Valores exclusivos para a demonstracao local.
+gateway:
+  pedidos-url: http://localhost:8081
+  jwt-secret: cHJvamV0by1maW5hbC1kZXYtc2VjcmV0LWNoYW5nZS1tZS0xMjM0NTY=
+  jwt-issuer: projeto-academico
+  rate-limit-per-minute: 10
+  require-https: false

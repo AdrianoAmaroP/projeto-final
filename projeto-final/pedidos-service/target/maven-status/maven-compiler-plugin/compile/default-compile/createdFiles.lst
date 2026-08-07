@@ -1,0 +1,11 @@
+br\com\projetofinal\pedidos\security\GatewayTrustFilter.class
+br\com\projetofinal\pedidos\config\SecurityConfig.class
+br\com\projetofinal\pedidos\dto\ErrorResponse.class
+br\com\projetofinal\pedidos\PedidosServiceApplication.class
+br\com\projetofinal\pedidos\security\RestAccessDeniedHandler.class
+br\com\projetofinal\pedidos\controller\PedidoController.class
+br\com\projetofinal\pedidos\exception\GlobalExceptionHandler.class
+br\com\projetofinal\pedidos\config\PedidosProperties.class
+br\com\projetofinal\pedidos\security\RestAuthenticationEntryPoint.class
+br\com\projetofinal\pedidos\dto\PedidoResponse.class
+br\com\projetofinal\pedidos\security\SecurityErrorWriter.class

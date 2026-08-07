@@ -1,0 +1,11 @@
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\config\PedidosProperties.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\config\SecurityConfig.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\controller\PedidoController.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\dto\ErrorResponse.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\dto\PedidoResponse.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\exception\GlobalExceptionHandler.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\PedidosServiceApplication.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\security\GatewayTrustFilter.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\security\RestAccessDeniedHandler.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\security\RestAuthenticationEntryPoint.java
+C:\Users\adria\OneDrive\READET~1\PROJET~1\PROJET~1\pedidos-service\src\main\java\br\com\projetofinal\pedidos\security\SecurityErrorWriter.java

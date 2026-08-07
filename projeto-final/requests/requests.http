@@ -1,0 +1,20 @@
+@gateway = http://localhost:8080
+@pedidos = http://localhost:8081
+
+### Cria um token USER para a demonstracao local.
+# Copie o campo token da resposta e substitua em @userToken.
+POST {{gateway}}/auth/demo-token?usuario=ana&role=USER
+
+### Cole aqui o token recebido na requisicao anterior.
+@userToken = COLE_O_TOKEN_AQUI
+
+### Pedidos pelo gateway: deve retornar 200.
+GET {{gateway}}/api/pedidos
+Authorization: Bearer {{userToken}}
+
+### Rota administrativa com USER: deve retornar 403.
+GET {{gateway}}/api/admin
+Authorization: Bearer {{userToken}}
+
+### Chamada direta ao backend: deve retornar 403.
+GET {{pedidos}}/api/pedidos
